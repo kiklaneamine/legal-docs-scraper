@@ -2,8 +2,9 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
-$src = 'C:\Users\hl\legal_docs_scraper\legal_docs'
-$dir = 'C:\Users\hl\Desktop\dossier amine avocat'
+$root = Split-Path -Parent $MyInvocation.MyCommand.Path
+$src = Join-Path $root 'legal_docs'
+$dir = Join-Path ([Environment]::GetFolderPath('Desktop')) 'dossier amine avocat'
 $dst = Join-Path $dir 'dossier amine avocat.zip'
 $tmp = "$dst.tmp"
 

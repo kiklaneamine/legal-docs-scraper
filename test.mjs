@@ -62,12 +62,14 @@ await check('fichiers du projet présents', () => {
   }
 });
 
-await check('skill OpenCode global enregistré (legal-consult)', () => {
-  const skill = 'C:\\Users\\hl\\.config\\opencode\\skills\\legal-consult\\SKILL.md';
+await check('skill OpenCode légal-consult présent dans le dépôt', () => {
+  const skill = at('.opencode/skills/legal-consult/SKILL.md');
   assert.ok(fs.existsSync(skill), 'SKILL.md introuvable');
   const text = fs.readFileSync(skill, 'utf8');
   assert.match(text, /^---[\s\S]*?description:/, 'description frontmatter manquante');
-  assert.match(text, /subagent|ask\.mjs/, 'méthode de délégation absente');
+  assert.match(text, /subagent/, 'méthode de délégation absente');
+  assert.match(text, /ask\.mjs/, 'commande de consultation absente');
+  assert.equal(text.includes('C:\\Users\\hl'), false, 'chemin absolu non portable dans le skill');
 });
 
 await check('package.json contient les scripts npm attendus', () => {

@@ -11,7 +11,7 @@ Workflow en deux temps :
 ## Installation
 
 ```powershell
-cd C:\Users\hl\legal_docs_scraper
+cd <chemin du dépôt>   # ex. C:\Users\hl\legal_docs_scraper
 npm install
 ```
 
@@ -84,19 +84,23 @@ Résultat attendu : **27 PASS | 0 FAIL | 0 SKIP**. Les tests du serveur web pass
 
 Dernier run : ✅ **27 PASS | 0 FAIL | 0 SKIP** (17 déc. 2026).
 
-## Mise sur GitHub (open source)
+## GitHub (open source)
 
-`.gitignore` exclut volontairement `node_modules/`, `legal_docs/`, `reports/`, `legal_index.json`, `*.zip` et `.env` : seul le **code source** est versionné (les documents restent la propriété de CNDP / DGI / OMPIC — voir `LICENSE`).
+📦 **https://github.com/kiklaneamine/legal-docs-scraper** (public, branche `main`, commit initial `e7029ce`).
+
+`.gitignore` exclut volontairement `node_modules/`, `legal_docs/`, `reports/`, `legal_index.json`, `*.zip` et `.env` : seul le **code source** est versionné (les documents restent la propriété de CNDP / DGI / OMPIC — voir `LICENSE`). Le skill OpenCode `legal-consult` est fourni dans `.opencode/skills/legal-consult/SKILL.md` (chemins portables).
+
+Pour cloner et contribuer :
 
 ```powershell
-git init
-git add .
-git commit -m "Initial commit: legal docs scraper + RAG agent"
-git remote add origin https://github.com/<TON-USER>/<TON-REPO>.git
-git push -u origin main
+git clone https://github.com/kiklaneamine/legal-docs-scraper.git
+cd legal-docs-scraper
+npm install
+npm run discover      # dry-run : rapport dans reports/
+npm run download      # après vérification du rapport
+npm run index
+npm test
 ```
-
-> `git` n'est pas installé sur la machine de développement actuelle : installe Git for Windows puis relance les commandes ci-dessus.
 
 ## À propos du User-Agent
 
