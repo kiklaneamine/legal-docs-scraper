@@ -1,0 +1,39 @@
+{
+  "_comment": "Editable seed list. Each entry: { url, category, label }. Discovery only crawls these hosts and follows at most one extra level of internal listing links (see config.mjs).",
+  "cndp": [
+    { "url": "https://www.cndp.ma/loi-09-08/", "category": "textes", "label": "Loi 09-08" },
+    { "url": "https://www.cndp.ma/decret-n-2-09-165/", "category": "textes", "label": "Décret 2-09-165" },
+    { "url": "https://www.cndp.ma/reglement-interieur/", "category": "textes", "label": "Règlement intérieur" },
+    { "url": "https://www.cndp.ma/deliberations-1/", "category": "deliberations", "label": "Délibérations" },
+    { "url": "https://www.cndp.ma/deliberation/", "category": "deliberations", "label": "Délibérations (archive)" },
+    { "url": "https://www.cndp.ma/nouvelles-deliberations-1/", "category": "deliberations", "label": "Nouvelles délibérations" },
+    { "url": "https://www.cndp.ma/notifier-une-declaration-type-de-declaration-formulaires/", "category": "formulaires", "label": "Déclarations" },
+    { "url": "https://www.cndp.ma/notifier-une-demande-dautorisation-prealable/", "category": "formulaires", "label": "Autorisation préalable" },
+    { "url": "https://www.cndp.ma/notifier-une-demande-de-transfert-a-letranger/", "category": "formulaires", "label": "Transfert international" }
+  ],
+  "dgi": [
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Arretes", "category": "textes", "label": "Code général des impôts / arrêtés" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Notes-circulaires", "category": "notes-circulaires", "label": "Notes circulaires" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Decrets", "category": "textes", "label": "Décrets et arrêtés" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Conventions-internationales", "category": "conventions", "label": "Conventions fiscales" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Charte-des-contribuables", "category": "guides", "label": "Charte du contribuable" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Taxes-locales", "category": "textes", "label": "Taxes locales" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Guides-fiscaux", "category": "guides", "label": "Guides fiscaux" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Formulaires-fiscaux", "category": "formulaires", "label": "Formulaires fiscaux" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Impots-sur-le-revenu", "category": "formulaires", "label": "Impôts sur le revenu" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Impots-sur-les-societes", "category": "formulaires", "label": "Impôts sur les sociétés" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Taxe-sur-la-valeur-ajoutee", "category": "formulaires", "label": "TVA" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Droits-d_enregistrement", "category": "formulaires", "label": "Droits d'enregistrement" },
+    { "url": "https://www.tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Droits-de-timbre", "category": "formulaires", "label": "Droits de timbre" }
+  ],
+  "ompic": [
+    { "url": "https://www.ompic.ma/fr/lois-et-reglementation", "category": "textes", "label": "Lois et réglementations (Loi 17-97)" },
+    { "url": "https://www.ompic.ma/fr/depot-de-marque-au-maroc", "category": "textes", "label": "Loi 23-13 modifiant 17-97" },
+    { "url": "https://www.ompic.ma/fr/marques/formulaires", "category": "formulaires", "label": "Formulaires marques" },
+    { "url": "https://www.ompic.ma/fr/brevets/formulaires-brevets", "category": "formulaires", "label": "Formulaires brevets" },
+    { "url": "https://www.ompic.ma/fr/directives-dexamen", "category": "guides", "label": "Directives d'examen" },
+    { "url": "https://www.ompic.ma/fr/depot-de-marque-au-maroc#procedure", "category": "guides", "label": "Procédure dépôt marque" },
+    { "url": "https://www.ompic.ma/fr/Depot-de-Brevet-dInvention-au-Maroc", "category": "guides", "label": "Dépôt brevet" },
+    { "url": "https://www.ompic.ma/fr/directives-dexamen#brevets", "category": "guides", "label": "Directives brevets" }
+  ]
+}

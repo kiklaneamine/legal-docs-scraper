@@ -1,0 +1,30 @@
+{
+  "name": "legal-docs-scraper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Safe discovery, download and RAG legal assistant for official CNDP, DGI and OMPIC documents",
+  "license": "MIT",
+  "keywords": ["scraper", "rag", "legal", "maroc", "cndp", "dgi", "ompic", "opencode"],
+  "scripts": {
+    "discover": "node discover.mjs",
+    "discover:probe": "node discover.mjs --probe",
+    "download": "node download.mjs",
+    "download:limit": "node download.mjs --limit 5",
+    "index": "node index.mjs",
+    "ask": "node ask.mjs",
+    "ask:raw": "node ask.mjs --raw",
+    "chat": "node ask.mjs --interactive",
+    "chat:web": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "mammoth": "^1.13.1",
+    "node-html-parser": "^9.0.22",
+    "pdfjs-dist": "^6.5.438",
+    "word-extractor": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

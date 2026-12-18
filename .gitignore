@@ -1,0 +1,12 @@
+node_modules/
+legal_docs/
+reports/
+legal_index.json
+*.zip
+*.part
+*.tmp
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
